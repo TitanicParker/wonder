@@ -1,5 +1,7 @@
 # Wonder
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 ### The Ongoing Study of the 54 Forms of Completed Intelligibility
 
 **Wonder exists to discover what becomes visible when intelligibility itself becomes the subject of sustained attention.**
